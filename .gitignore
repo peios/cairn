@@ -1,0 +1,6 @@
+# Build artifacts
+cairn
+
+# Project tracking data (user-local)
+.cairn/
+.pm/
